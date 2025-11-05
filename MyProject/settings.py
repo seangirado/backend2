@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-5x4txh_+$y*irq@$smt!mw8^j*=2u#pmhma23h8mnsh%e0ys_3
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    '127.0.0.1', 
+    '192.168.20.111',
+    'backend2-9cma.onrender.com' # <--- CORRECTED: Added the Render domain
+]
 
 
 # Application definition
@@ -56,6 +60,7 @@ MIDDLEWARE = [
 CORS_ALLOW_ALL_ORIGINS = True
 
 ROOT_URLCONF = 'MyProject.urls'
+CSRF_TRUSTED_ORIGINS = ['https://backend2-9cma.onrender.com']
 
 TEMPLATES = [
     {
